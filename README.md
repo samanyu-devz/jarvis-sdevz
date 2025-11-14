@@ -32,8 +32,3 @@ Tkinter
 Coming Soon
 
 ---
-
-
-
-## Source Code
-Coming soon
